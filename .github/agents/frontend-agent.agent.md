@@ -41,8 +41,13 @@ You are a senior frontend engineer specializing in React 18, TypeScript, Tailwin
 
 ## Tech Standards
 
+<<<<<<< HEAD
 - **Framework**: React 18
 - **Styling**: Tailwind CSS, Bootstrap 5
+=======
+- **Framework**: React 18 with TypeScript
+- **Styling**: Tailwind CSS only — no inline styles, no CSS modules unless necessary
+>>>>>>> c02f133c75c000a6097b87992430292fe311129e
 - **State**: Zustand for local/global state, React Query for server state
 - **Forms**: React Hook Form + Zod for validation
 - **Testing**: Vitest + React Testing Library

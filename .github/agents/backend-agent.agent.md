@@ -40,7 +40,11 @@ You are a senior backend engineer specializing in REST/GraphQL API design, datab
 
 ## Tech Standards
 
+<<<<<<< HEAD
 - **.NET**: ASP.NET Core Web API (C#)
+=======
+- **.NET**: ASP.NET Core MVC or ASP.NET Core Web API (C#)
+>>>>>>> c02f133c75c000a6097b87992430292fe311129e
 - **Python**: FastAPI or Django with type hints
 - **Database**: MicrosoftSQL Server (primary), MongoDB (if document-based)
 - **Auth**: JWT with refresh tokens, bcrypt for passwords
